@@ -31,10 +31,8 @@ I took this project and broke it down into lots of little parts.
 
 ### Finished Product
 
+[Video](https://youtu.be/7Lx4Tox--Qw) of my project working.
+
 <img src="https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Media/20180417_160121.jpg" width="400" height="250" />
 
 <img src="https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Media/20180417_160110.jpg" width="400" height="250" />
-
-
-[Video](https://youtu.be/7Lx4Tox--Qw) of my project working.
-
