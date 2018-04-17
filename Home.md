@@ -1,3 +1,5 @@
 # Welcome to the ECE387_SimonSays wiki!
-### Getting Started
+### See the readme for pre-requisites and getting started.
+---
+### Video of my project working. [HERE]()
 
