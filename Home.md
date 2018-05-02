@@ -3,14 +3,6 @@
 
 ---
 
-### Road Blocks
-   * Trying to connect the MTDS to the Arduino was a pain. I couldn't find any documentation on the subject so I had to ask Digilent directly. 
-   * Once the MTDS was connected, it took a lot of time to sift through examples from Digilent to find ones that applied to my application. 
-   * Drawing objects on the display took a lot of tweaking. The documentation from Digilent is incorrectly commented in multiple sections.
-   * It was difficult to know where I would need to update my screen. It took maybe 20 tries for me to get the button objects to stay on the screen when I wanted them to be there.
-
----
-
 ### My Apporach
 I took this project and broke it down into lots of little parts.
    1. I went through the MTDS examples and taught myself how to draw shapes on the screen. 
@@ -21,6 +13,13 @@ I took this project and broke it down into lots of little parts.
    6. I then added the game variables, methods and logic.
    7. A ton more tweaking.
    8. Then added in the game score and time out check.
+
+---
+
+### Road Blocks
+   * I couldn't find any documentation on how connect the MTDS to the Arduino so I had to ask Digilent directly. 
+   * Drawing objects on the display for the first time was frustrating. Digilents comments in the examples don't specify where (0,0) is on the display.
+   * It was difficult to know where I would need to update the screen. It took maybe 20 tries for me to get the button objects to stay on the screen when I wanted them to be there.
 
 ---
 
