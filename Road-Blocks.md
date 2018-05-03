@@ -1,0 +1,3 @@
+   * I couldn't find any documentation on how connect the MTDS to the Arduino so I had to ask Digilent directly. 
+   * Drawing objects on the display for the first time was frustrating. Digilents comments in the examples don't specify where (0,0) is on the display.
+   * It was difficult to know where I would need to update the screen. It took maybe 20 tries for me to get the button objects to stay on the screen when I wanted them to be there.
