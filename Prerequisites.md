@@ -1,5 +1,5 @@
 1. [Arduino IDE](https://www.arduino.cc/en/Main/Software)
-2. [Arduino Uno](https://store.arduino.cc/usa/arduino-uno-rev3)   
+2. [Arduino Uno](https://www.arduino.cc/)   
 <img src="https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Media/Arduino.png" width="300" height="200" />    
 
 3. [Pmod MTDS](https://store.digilentinc.com/pmod-mtds-multi-touch-display-system/)
