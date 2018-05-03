@@ -1,0 +1,2 @@
+   * All of the logic within my code is my own work, i.e. the way the methods are called and how the game works.
+   * I only used the examples from Digilent to learn how to use the MTDS. From those examples I wrote new code to fit my needs.
