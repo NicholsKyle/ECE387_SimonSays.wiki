@@ -32,7 +32,8 @@ I took this project and broke it down into lots of little parts.
 ### Miscellaneous References
    * Download the MTDS library for Arduino IDE [(HERE)](https://reference.digilentinc.com/reference/software/mtds/start)
    * How to connect the MTDS to an Arduino Uno [(HERE)](https://forum.digilentinc.com/topic/9302-how-to-connect-a-pmod-mtds-to-an-arduino-uno/)
-   * Learn how to draw shapes/ text onto the MTDS display. For shapes go to line 669 and for text go to 2403 [(HERE)](https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Example_Code/MtdsDemo1_DRAW.ino)
+   * Learn how to change the orientation of the MTDS [HERE](https://github.com/NicholsKyle/ECE387_SimonSays/tree/master/Example_Code/Most_Helpful)
+   * Learn how to draw shapes/ text onto the MTDS display. For shapes go to line 669 and for text go to 2403 [(HERE)](https://github.com/NicholsKyle/ECE387_SimonSays/tree/master/Example_Code/Most_Helpful)
    * Learn how to read MTDS touch messages [(HERE)](https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Example_Code/MtdsDemo4_TOUCH.ino)
    * Review how to connect/ use a piezo speaker [(HERE)](https://programmingelectronics.com/an-easy-way-to-make-noise-with-arduino-using-tone/)
    * Arduino IDE main reference page [(HERE)](https://www.arduino.cc/reference/en/)
