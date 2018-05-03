@@ -7,3 +7,6 @@ I took this project and broke it down into lots of little parts.
    6. I then added the game variables, methods and logic.
    7. A ton more tweaking.
    8. Then added in the game score and time out check.
+---
+   * All of the logic within my code is my own work, i.e. the way the methods are called and how the game works.
+   * I only used the examples from Digilent to learn how to use the MTDS. From those examples I wrote new code to fit my needs.
