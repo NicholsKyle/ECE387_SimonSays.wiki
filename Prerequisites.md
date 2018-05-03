@@ -12,9 +12,9 @@
 <img src="https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Media/SD_READER.jpg" width="300" height="200" />    
 
 6. [Piezo speaker](https://www.amazon.com/Adafruit-Small-Enclosed-Piezo-ADA1740/dp/B00OKCR7EG/ref=sr_1_1?s=electronics&ie=UTF8&qid=1525377786&sr=1-1&keywords=piezo+speaker)   
-<img src="https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Media/Piezo_Speaker.jpg" width="300" height="200" />    
+<img src="https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Media/Piezo_Speaker.jpg" width="340" height="200" />    
 
-7. [Jumper wires](https://www.amazon.com/Solderless-Flexible-Breadboard-Jumper-100pcs/dp/B005TZJ0AM/ref=sr_1_3?ie=UTF8&qid=1525377916&sr=8-3&keywords=breadboard+wires)
-<img src="https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Media/Jumper_Wires.png" width="300" height="200" />    
+7. [Jumper wires](https://www.amazon.com/120pcs-Multicolored-Breadboard-Arduino-raspberry/dp/B01LZF1ZSZ/ref=sr_1_3?ie=UTF8&qid=1525378307&sr=8-3&keywords=jumper+wire)
+<img src="https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Media/Jumper_wire.png" width="" height="260" />    
 
 **DISCLAIMER:** linked sites may not have the cheapest prices on the market
