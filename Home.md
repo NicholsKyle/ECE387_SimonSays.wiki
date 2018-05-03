@@ -1,14 +1,23 @@
 # Welcome to the ECE387_SimonSays wiki!
+
 ### See the [readme](https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/README.md) for detailed instructions on how to connect the MTDS to an Arduino Uno. 
+
 
 This Wiki includes the following:
 
-   1. [My approach](https://github.com/NicholsKyle/ECE387_SimonSays/wiki/My-Apporach)- My thinking behind how I broke up and completed this project. Includes my game process thoughts.
-   2. []()
-   3. []()
-   4. []()
-   5. []()
-   6. []()
+
+1. Prerequisites
+   * A comprehensive list of the components (with links to buy) I used for this project.
+2. My Design
+   * This page includes my thought process behind the methods I wrote and a schematic of my design.
+3. Road Blocks
+   * Describes the walls I hit and how I got around them.
+4. Final Product
+   * A video demo and pictures of my final product.
+5. Know Issues and Notes
+   * Know problems that my system has that I'm still working out.
+6. Miscellaneous References
+   * A list of references that I used when writing my program.
 
 
 
