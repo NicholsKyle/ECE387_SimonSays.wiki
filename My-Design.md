@@ -22,7 +22,9 @@ I took this project and broke it down into lots of little parts/tasks.
    6. If the player lost, a tune will play and a big red oval is displayed on the screen.
    7. The game variables and both arrays now need to be reset/ cleared of data. The program then loops back to step 1 and waits for the player to start a new game.
  
----
+---   
+
+ <img src="https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Media/Screen%20Shot%202018-05-04%20at%209.55.57%20AM.png" width="780" height="700" />     
 
 ### Added Value 
 Methods that I wrote without references:
