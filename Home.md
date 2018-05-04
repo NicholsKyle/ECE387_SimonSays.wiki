@@ -10,6 +10,8 @@ This Wiki includes the following:
    * A comprehensive list of the components (with links to buy) I used for this project.
 2. My Design
    * This page includes my thought process behind the methods I wrote and a schematic of my design.
+3. Added Value
+   * Describes the work I did for this project.
 3. Road Blocks
    * Describes the walls I hit and how I got around them.
 4. Final Product
