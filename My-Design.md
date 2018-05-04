@@ -15,25 +15,20 @@ I took this project and broke it down into lots of little parts/tasks.
  
 ---   
 
-    
+### Schematic Drawing
 
-### Added Value 
-Methods that I wrote without references:
-   * clearMasterCode
-   * clearUserCode
-   * testMatch
-   * printMaster
-   * printUser
+ <img src="https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Media/Schematic_Diagram.png" width="480" height="440" />    
 
-Methods where I modified MTDS examples:
-   * getTwoTouch
-   * drawWelcomeScreen
-   * coverWelcomeScreen
-   * drawScore
-   * displayMasterCode
-   * getUserCode
-   * gameLost
-   * All of the draw button methods
+| Key: Arduino to MTDS       | Key: Arduino to piezo speaker |
+|---|---|
+| GND -> pin 11-GND          | pin 2 -> pin-VCC 
+| pin 13/SCK -> pin 4-SCK    | GND -> pin-GND 
+| pin 12/MISO -> pin 3-MISO  |  
+| pin 11/MOSI -> pin 2-MOSI  |   
+| pin 10/SS -> pin 1/CS      |   
+| pin 5/PWM -> pin 8-RESET   |   
+| 5V -> pin 12-VCC           |  
+
 
 
 
