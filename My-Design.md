@@ -11,7 +11,7 @@ I took this project and broke it down into lots of little parts/tasks.
 
 ### Game Logic   
 
- <img src="https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Media/Game_Explanation.png" width="800" height="600" /> 
+ <img src="https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Media/Game_Explanation.png" width="800" height="650" /> 
  
 ---   
 
