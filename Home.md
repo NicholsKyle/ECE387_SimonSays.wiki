@@ -12,13 +12,13 @@ This Wiki includes the following:
    * This page includes my thought process behind the methods I wrote and a schematic of my design.
 3. Added Value
    * Describes the work I did for this project.
-3. Road Blocks
+4. Road Blocks
    * Describes the walls I hit and how I got around them.
-4. Final Product
+5. Final Product
    * A video demo and pictures of my final product.
-5. Know Issues and Notes
+6. Know Issues and Notes
    * Know problems that my system has that I'm still working out.
-6. Miscellaneous References
+7. Miscellaneous References
    * A list of references that I used when writing my program.
 
 
