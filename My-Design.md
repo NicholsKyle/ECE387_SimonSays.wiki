@@ -9,7 +9,7 @@ I took this project and broke it down into lots of little parts/tasks.
 ---
 ### Game Logic
 
- <img align="right" src="https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Media/Game_Logic.png" width="500" height="550" />    
+ <img align="right" src="https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Media/Game_Logic.png" width="300" height="650" />    
 
    1. Displays the welcome screen and pervious games score. Waits for the player to start the game by touching two fingers to the screen.
    2. In order to delete the text from the welcome screen we have to draw a black square over the screen. Then on top of the black square we draw the buttons. To simplify the code, the drawButtons method simply calls on the four individual draw button methods. 
