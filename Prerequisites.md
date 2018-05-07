@@ -1,3 +1,6 @@
+Links are to where you can buy/ download each item.   
+**DISCLAIMER:** linked sites may not have the cheapest prices on the market.
+
 1. [Arduino IDE](https://www.arduino.cc/en/Main/Software)
 2. [Arduino Uno](https://www.arduino.cc/)   
 <img src="https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Media/Arduino.png" width="300" height="200" />    
@@ -16,5 +19,3 @@
 
 7. [Jumper wires](https://www.amazon.com/120pcs-Multicolored-Breadboard-Arduino-raspberry/dp/B01LZF1ZSZ/ref=sr_1_3?ie=UTF8&qid=1525378307&sr=8-3&keywords=jumper+wire)
 <img src="https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Media/Jumper_wire.png" width="" height="260" />    
-
-**DISCLAIMER:** linked sites may not have the cheapest prices on the market
