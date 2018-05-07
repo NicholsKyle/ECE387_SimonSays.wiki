@@ -9,17 +9,17 @@ This Wiki includes the following:
 1. Prerequisites
    * A comprehensive list of the components (with links to buy) I used for this project.
 2. My Design
-   * This page includes my thought process behind the methods I wrote and a schematic of my design.
+   * My thought process behind the methods I wrote and a schematic of my design.
 3. Added Value
    * Describes the work I did for this project.
 4. Road Blocks
    * Describes the walls I hit and how I got around them.
 5. Final Product
-   * A video demo and pictures of my final product.
+   * A video demo and pictures of my project.
 6. Know Issues and Notes
    * Know problems that my system has that I'm still working out.
 7. Miscellaneous References
-   * A list of references that I used when writing my program.
+   * A list of references that I used when writing my program and within this report.
 
 
 
