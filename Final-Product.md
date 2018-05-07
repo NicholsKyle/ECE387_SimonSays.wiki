@@ -5,7 +5,7 @@ See my project in action by viewing this [video](https://youtu.be/t0SXByPyB44).
 ---
 
 ### Top View:    
-See the [schematic](https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Media/Schematic_Diagram.png) for pin outs.   
+See the [schematic](https://github.com/NicholsKyle/ECE387_SimonSays/wiki/My-Design#schematic-drawing) for pin outs.   
 
 <img src="https://github.com/NicholsKyle/ECE387_SimonSays/blob/master/Media/Top_View.jpg" width="400" height="250" />
 
