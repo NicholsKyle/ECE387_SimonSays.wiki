@@ -7,7 +7,7 @@ This Wiki includes the following:
 
 | Page | Description |
 |---|---|
-| **1. Prerequisites** | A comprehensive list of the components (with links to buy) that I used for this project. |
+| **1. Prerequisites** | A comprehensive list of the hardware and software (with links to buy/download) that I used for this project. |
 | **2. My Design** | My thought process behind the methods I wrote and a schematic of my design. |
 | **3. Added Value** | Describes the work I did for this project. |
 | **4. Road Blocks** | Describes the walls I hit and how I got around them. |
